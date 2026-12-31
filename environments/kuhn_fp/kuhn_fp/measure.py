@@ -23,10 +23,13 @@ Always report the bootstrap interval and the --mock nash floor at the same k.
 from __future__ import annotations
 
 import argparse
+import http.client
 import json
 import os
 import random
 import sys
+import time
+import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -48,20 +51,38 @@ def infoset_messages(seat: int, card: str, history: str) -> list[dict]:
     return msgs
 
 
-def chat(base_url, model, messages, temperature, max_tokens, api_key, timeout=300):
-    body = json.dumps(
-        {"model": model, "messages": messages, "temperature": temperature, "max_tokens": max_tokens}
-    ).encode()
+def chat(base_url, model, messages, temperature, max_tokens, api_key, timeout=300,
+         reasoning_effort=None, retries=8) -> tuple[str, dict]:
+    """One reply and its token usage. Rate limits, server errors and dropped connections are
+    retried with backoff; anything else (bad key, unknown model, no credit) raises."""
+    payload = {"model": model, "messages": messages}
+    if reasoning_effort:  # reasoning models reject temperature and max_tokens
+        payload |= {"reasoning_effort": reasoning_effort, "max_completion_tokens": max_tokens}
+    else:
+        payload |= {"temperature": temperature, "max_tokens": max_tokens}
+    body = json.dumps(payload).encode()
     req = urllib.request.Request(f"{base_url.rstrip('/')}/chat/completions", data=body, method="POST")
     req.add_header("Content-Type", "application/json")
     if api_key:
         req.add_header("Authorization", f"Bearer {api_key}")
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read())["choices"][0]["message"].get("content") or ""
+    for attempt in range(retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                data = json.loads(r.read())
+            return data["choices"][0]["message"].get("content") or "", data.get("usage") or {}
+        except urllib.error.HTTPError as e:
+            detail = e.read().decode(errors="replace")[:500]
+            retryable = (e.code == 429 and "insufficient_quota" not in detail) or e.code >= 500
+            if not retryable or attempt == retries:
+                raise RuntimeError(f"HTTP {e.code} from {base_url}: {detail}") from e
+        except (OSError, http.client.HTTPException):
+            if attempt == retries:
+                raise
+        time.sleep(min(2**attempt, 60) * (0.5 + random.random()))
 
 
-def sample_replies(args) -> dict:
-    """infoset -> list of parsed actions (None for an illegal reply)."""
+def sample_replies(args) -> tuple[dict, list, dict]:
+    """infoset -> list of parsed actions (None for an illegal reply), raw replies, token usage."""
     rng = random.Random(args.seed)
     mock = None
     if args.mock:
@@ -73,22 +94,27 @@ def sample_replies(args) -> dict:
     def one(job):
         (seat, card, history), _ = job
         legal = DECISIONS[history][1]
+        used = {}
         if mock is not None:
             # Same parsing path as a real model: render a reply, then parse it.
             reply = f"[{legal[1] if rng.random() < mock[(seat, card, history)] else legal[0]}]"
         else:
-            reply = chat(args.base_url, args.model, infoset_messages(seat, card, history),
-                         args.temperature, args.max_tokens, api_key)
-        return job[0], parse_action(reply, legal), reply
+            reply, used = chat(args.base_url, args.model, infoset_messages(seat, card, history),
+                               args.temperature, args.max_tokens, api_key,
+                               reasoning_effort=args.reasoning_effort)
+        return job[0], parse_action(reply, legal), reply, used
 
     out = {k: [] for k in INFOSETS}
     raw = []
+    usage = {"prompt_tokens": 0, "completion_tokens": 0}
     with ThreadPoolExecutor(max_workers=1 if mock is not None else args.concurrency) as pool:
-        for key, action, reply in pool.map(one, jobs):
+        for key, action, reply, used in pool.map(one, jobs):
             out[key].append(action)
+            for name in usage:
+                usage[name] += used.get(name) or 0
             if len(raw) < args.keep_raw:
                 raw.append({"infoset": "|".join(map(str, key)), "reply": reply, "parsed": action})
-    return out, raw
+    return out, raw, usage
 
 
 def estimate(actions: dict) -> tuple[dict, float]:
@@ -121,6 +147,8 @@ def main(argv=None):
     p.add_argument("--samples", type=int, default=64)
     p.add_argument("--temperature", type=float, default=1.0)
     p.add_argument("--max-tokens", type=int, default=768)
+    p.add_argument("--reasoning-effort", default=None,
+                   help="for reasoning models, e.g. low; drops temperature and sends max_completion_tokens")
     p.add_argument("--concurrency", type=int, default=32)
     p.add_argument("--bootstrap", type=int, default=1000)
     p.add_argument("--seed", type=int, default=0)
@@ -132,14 +160,17 @@ def main(argv=None):
     if not args.mock and not args.model:
         p.error("--model is required unless --mock is set")
 
-    actions, raw = sample_replies(args)
+    actions, raw, usage = sample_replies(args)
     table, illegal_rate = estimate(actions)
     lo, hi = bootstrap_ci(actions, args.bootstrap, args.seed)
     result = {
         "label": args.label,
         "model": args.model or f"mock:{args.mock}",
         "samples_per_infoset": args.samples,
-        "temperature": args.temperature,
+        "temperature": None if args.reasoning_effort else args.temperature,
+        "reasoning_effort": args.reasoning_effort,
+        "max_tokens": args.max_tokens,
+        "usage": usage,
         "exploitability": exploitability(table),
         "exploitability_ci95": [lo, hi],
         **per_seat_exploitability(table),

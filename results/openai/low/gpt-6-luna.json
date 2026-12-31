@@ -1,0 +1,3876 @@
+{
+  "label": null,
+  "model": "gpt-6-luna",
+  "samples_per_infoset": 64,
+  "temperature": null,
+  "reasoning_effort": "low",
+  "max_tokens": 4000,
+  "usage": {
+    "prompt_tokens": 173184,
+    "completion_tokens": 114842
+  },
+  "exploitability": 0.08333333333333334,
+  "exploitability_ci95": [
+    0.06742350260416666,
+    0.1077880859375
+  ],
+  "seat0_exploited": 0.03298611111111112,
+  "seat1_exploited": 0.13368055555555555,
+  "illegal_rate": 0.0,
+  "strategy": {
+    "0|J|": 0.375,
+    "0|Q|": 0.046875,
+    "0|K|": 1.0,
+    "1|J|check": 0.671875,
+    "1|Q|check": 0.015625,
+    "1|K|check": 1.0,
+    "1|J|bet": 0.0,
+    "1|Q|bet": 0.796875,
+    "1|K|bet": 1.0,
+    "0|J|check-bet": 0.015625,
+    "0|Q|check-bet": 0.75,
+    "0|K|check-bet": 1.0
+  },
+  "raw_sample": [
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|J|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|Q|",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "With the highest card, betting can win an extra chip when Player 1 calls. [bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "0|K|",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "With Q, checking avoids risking a chip against a possible K. [check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|Q|check",
+      "reply": "[check]",
+      "parsed": "check"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|K|check",
+      "reply": "[bet]",
+      "parsed": "bet"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "With a J, fold rather than call. [fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|J|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|Q|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "With K, you have the highest card, so call. [call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "With K, you have the highest possible card. [call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "With K, call. [call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "1|K|bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|J|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|Q|check-bet",
+      "reply": "[fold]",
+      "parsed": "fold"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    },
+    {
+      "infoset": "0|K|check-bet",
+      "reply": "[call]",
+      "parsed": "call"
+    }
+  ]
+}
