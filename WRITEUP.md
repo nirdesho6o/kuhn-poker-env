@@ -50,8 +50,10 @@ strategies, not your current self. This tests it with a language model.
 
 ## Pre-registration
 
-Written Dec 29 2026, before any full run: `PREREG.md`. Only a short smoke test (Dec 28), to
-check setup and speed, came earlier. Primary metric: average-strategy
+Written Dec 29 2026, before any full run: `PREREG.md`. The same file is in version 2 of the
+[Kaggle code dataset](https://www.kaggle.com/datasets/nirdesho6o/kuhn-poker-env), uploaded that
+day at 10:40 UTC, five minutes before the first full run started. Only smoke tests, to check
+setup and speed, came before that run. Primary metric: average-strategy
 exploitability at step 60. Success: FP lower than self-play by more than 0.1 in at least 2
 of 3 seeds. Predictions at step 60: self-play avg 0.33 / last 0.39; FP avg 0.16 / last
 0.24; no-signal groups after step 30: self-play 55%, FP 20%.
