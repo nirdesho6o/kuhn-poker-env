@@ -8,7 +8,7 @@ self-play by the pre-registered margin (0.1 on average-strategy exploitability) 
 seeds; the bar was 2 of 3. Rerunning self-play on one seed moved its score by 0.14, more than
 the margin itself, so three seeds can't settle the question.
 
-![Exploitability per step, all six logged runs](results/exploitability_6runs.png)
+![Exploitability per step, all runs](results/exploitability_all_runs.png)
 
 | Seed | Self-play avg | FP avg | Self-play last | FP last |
 | --- | --- | --- | --- | --- |
@@ -17,8 +17,9 @@ the margin itself, so three seeds can't settle the question.
 | 2 | 0.264 | 0.162 | 0.186 | 0.250 |
 
 Exploitability at step 60 in chips per hand; lower is better, 0 is a Nash equilibrium, the base
-model is 0.333. *The logs of this first seed 42 run were lost, so its row can't be recomputed;
-the figure and `results/logs/` hold a rerun. Fictitious play also trained on about half as many
+model is 0.333. *Seed 42 was run twice and the first run counts. Its scores come from its saved
+notebook, `results/seed42_first_run.ipynb`; the full logs in `results/logs/` are from the second
+run (dashed in the figure). Fictitious play also trained on about half as many
 replies as self-play. [WRITEUP.md](WRITEUP.md) has the details and
 [PREREG.md](PREREG.md) the pre-registration.
 
@@ -31,7 +32,8 @@ replies as self-play. [WRITEUP.md](WRITEUP.md) has the details and
 - `environments/kuhn_fp/`: the package published to the Prime Intellect Environments Hub.
 - `kaggle/`: the training loop (`grpo_kuhn.py`), the notebook that ran it on free T4s, and the
   scripts that turn runs into tables and figures.
-- `results/`: logs of six runs, the figures, and the script that draws them.
+- `results/`: logs of six runs, the notebook of the first seed 42 run, the figures, and the
+  script that draws them.
 - `DESIGN.md`: design choices and prior work.
 - `tests/`: 38 tests.
 

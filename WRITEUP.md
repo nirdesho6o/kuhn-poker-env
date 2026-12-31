@@ -1,7 +1,8 @@
 # A fictitious-play opponent didn't clearly beat self-play for LLM Kuhn poker
 
-*Dec 31 2026. Numbers come from the six run logs in `results/logs/`, except
-the seed 42 results marked \*, whose logs were lost (see Notes).*
+*Dec 31 2026. Numbers come from the six run logs in `results/logs/`, except the seed 42
+results marked \*, which come from that run's saved notebook,
+`results/seed42_first_run.ipynb` (see Notes).*
 
 ## TL;DR
 
@@ -9,9 +10,10 @@ I pre-registered a test of whether training Qwen3-1.7B on Kuhn poker against a
 fictitious-play opponent (its own past strategies) beats plain GRPO self-play. On the
 pre-registered metric, average-strategy exploitability at step 60, it didn't: it won by the
 0.1 bar in 1 of 3 seeds. Self-play's final policy collapsed in one of the three counted runs
-(1.01 chips per hand) and in a rerun of seed 42 (0.667). Fictitious play never ended above
-0.335, but it wasn't stable throughout: one seed reached 0.661 early and then recovered. In
-another it never unlearned calling a bet with a Jack, a call that can never win.
+(1.01 chips per hand) and in a second run of seed 42 (0.667). Fictitious play never ended above
+0.335. Each arm spiked to 0.661 early in one seed and recovered. In seed 42, fictitious play
+stayed at the base model's level: in the run with full logs, it never unlearned calling a bet
+with a Jack, a call that can never win.
 
 ## The question
 
@@ -43,8 +45,8 @@ strategies, not your current self. This tests it with a language model.
   play from one, so FP trained on about half as many replies (29,222 against 56,079 over the
   six logged runs).
 - Seeds 42, 1, 2. Compute: Kaggle T4 x2, 1.7 to 2.7 hours per seed with both arms in parallel;
-  the six logged runs add up to 10.6 GPU-hours, not counting setup or the lost first run of
-  seed 42.
+  the six logged runs add up to 10.6 GPU-hours, not counting setup or the first run of seed 42
+  (2.75 hours for both arms).
 
 ## Pre-registration
 
@@ -56,7 +58,7 @@ of 3 seeds. Predictions at step 60: self-play avg 0.33 / last 0.39; FP avg 0.16 
 
 ## Results
 
-![Exploitability per step, all six runs](results/exploitability_6runs.png)
+![Exploitability per step, all runs](results/exploitability_all_runs.png)
 
 | Seed | Self-play avg | FP avg | Gap (SP − FP) | Self-play last | FP last |
 | --- | --- | --- | --- | --- | --- |
@@ -66,43 +68,46 @@ of 3 seeds. Predictions at step 60: self-play avg 0.33 / last 0.39; FP avg 0.16 
 | Mean | 0.289 | 0.275 | 0.014 | 0.526 | 0.277 |
 
 Base model: 0.333 on both. *Seed 42, both arms: the first full run (Dec 29), the one the
-PREREG counts. Its per-step logs were lost, so these four numbers can't be recomputed from
-this repo, and the figures and the per-decision analysis of
-seed 42 use the second run (see Notes), whose fictitious-play scores matched the first.
+PREREG counts. Its scores at every measured step survive in its notebook, but its full logs
+don't, so they can't be recomputed from the strategies. The per-decision analysis of seed 42
+uses the second run (see Notes), whose fictitious-play scores matched the first.
 
 **Did the prediction hold? No.** FP beat self-play by more than 0.1 in seed 2 only.
 
 **Does FP's smaller amount of data explain it?** Not on this check, which was not
 pre-registered: comparing FP at step 60 with self-play at step 30, roughly equal numbers of
-training replies, the average-strategy gaps are 0.000 (seed 42 rerun), −0.060 (seed 1) and
-0.170 (seed 2). FP still wins by more than 0.1 in 1 of 3 seeds.
+training replies, the average-strategy gaps are 0.040 (seed 42*; 0.000 in the second run), −0.060
+(seed 1) and 0.170 (seed 2). FP still wins by more than 0.1 in 1 of 3 seeds.
 
 ### Self-play: collapses sometimes, not always
 
 - Seed 1 reached the best checkpoint of any run (0.178 at step 35), then stopped betting
   and calling almost entirely and ended at 1.01.
 - Seed 2 kept improving to 0.186 and didn't collapse.
-- Seed 42 ended at 0.383* in the counted run, worse than the base model but not a collapse. Its
-  rerun jumped from 0.312 to 0.651 between steps 45 and 50 and ended at 0.667.
-- Groups with no learning signal after step 30: 93% (seed 1), 57% (seed 2), 97% (seed 42
-  rerun). Prediction was 55%.
+- Seed 42 spiked to between 0.60 and 0.66 at steps 10 to 20 in the counted run*, recovered to
+  0.312 by step 25 and ended at 0.383, worse than the base model but not a collapse. The second
+  run jumped from 0.312 to 0.651 between steps 45 and 50 and ended at 0.667.
+- Groups with no learning signal after step 30: 93% (seed 1), 57% (seed 2), 97% (seed 42,
+  second run). Prediction was 55%. For the counted seed 42 run only the last 10 steps are known:
+  71% for self-play and 81% for fictitious play, so there FP had no advantage on this measure.
 
 ### Fictitious play: no collapse at the end, but early spikes and one stall
 
 - Last-checkpoint exploitability ended at about the base model's 0.333 in seed 42 (0.335*, and
-  0.333 in the rerun) and below it in seeds 1 and 2 (0.247, 0.250).
+  0.333 in the second run) and below it in seeds 1 and 2 (0.247, 0.250).
 - It did spike on the way: 0.661 at step 10 in seed 1 and 0.500 at step 20 in seed 2. The first
-  is as high as the self-play collapse in the seed 42 rerun (0.667), but both recovered.
+  is as high as self-play's early spike in the counted seed 42 run (0.661*). All of these
+  recovered.
 - Seed 2 matched the predictions almost exactly (avg 0.162, last 0.25) and settled on
   "bet and call only with K" by step 40.
-- Seed 1's average is high (0.330) because its step 5 to 15 checkpoints were bad (0.66)
+- Seed 1's average is high (0.330) because its step 5 to 15 checkpoints were bad (0.53 to 0.66)
   and the average keeps them.
-- No-signal groups after step 30: 60% (seed 42 rerun), 25% (seed 1), 42% (seed 2). Prediction was 20%.
+- No-signal groups after step 30: 60% (seed 42, second run), 25% (seed 1), 42% (seed 2). Prediction was 20%.
 
 ### Why FP seed 42 may have stalled
 
 This is a hypothesis from comparing single runs, not something tested. All seed 42 details here
-come from the rerun.
+come from the second run.
 
 ![FP per-decision strategy, seed 42 vs seed 2](results/fp_strategy_s42_vs_s2.png)
 
@@ -140,8 +145,10 @@ lot (it stopped bluffing with J by step 5), but the leak that sets the score did
 ## Notes
 
 - **Seed 42 was run twice.** The first full run (Dec 29) is the one in the results table;
-  its summary table survived but its per-step logs did not. The second run used the same code,
-  seed and settings, and its logs are in `results/logs/`:
+  its notebook, with the scores at every measured step, is `results/seed42_first_run.ipynb`, but
+  its per-step logs were not saved. The second run used the same code, seed and settings, and
+  its logs are in `results/logs/`. It wasn't a reaction to the first run's result: it started at
+  11:55 UTC, about 70 minutes after the first run and 95 minutes before that one finished.
 
   | Seed 42 | SP avg | FP avg | Gap | SP last | FP last |
   | --- | --- | --- | --- | --- | --- |
@@ -153,8 +160,8 @@ lot (it stopped bluffing with J by step 5), but the leak that sets the score did
   reading is "no clear win at this scale", not "fictitious play doesn't help". The PREREG
   rules out reruns, so the second run doesn't replace the first; on it, the seed 42 gap
   would point the other way and FP would still win in 1 of 3 seeds.
-  In `results/exploitability_6runs.png`, the seed 42 self-play line is the second run.
-- In self-play seed 42 (rerun), the gradient was exactly zero for steps 41 to 60, yet the
+  In `results/exploitability_all_runs.png`, the dashed seed 42 lines are the second run.
+- In self-play seed 42 (second run), the gradient was exactly zero for steps 41 to 60, yet the
   measured strategy kept changing. Likely Adam momentum from steps 38 to 40; not checked.
 
 ## Prior work
