@@ -26,7 +26,7 @@ The model's seat alternates by hand (`--env.model-seat -1`), or pin it with 0 or
 ## Quick start
 
 ```sh
-prime env install kuhn-fp
+prime env install nirdesho6o/kuhn-fp
 prime eval run kuhn-fp -m openai/gpt-4.1-mini -n 20
 ```
 
@@ -49,6 +49,7 @@ exploitability measurement.
 A small pre-registered study trained Qwen3-1.7B on the same game and prompts, with a separate
 training loop, against a fictitious-play pool and against itself (3 seeds, 60 GRPO steps). The
 result was inconclusive: fictitious play won by the pre-registered margin in 1 of 3 seeds.
+[Write-up](https://github.com/nirdesho6o/kuhn-poker-env/blob/main/WRITEUP.md).
 
 ## License
 MIT.

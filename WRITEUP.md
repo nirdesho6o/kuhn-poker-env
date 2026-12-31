@@ -179,4 +179,9 @@ lot (it stopped bluffing with J by step 5), but the leak that sets the score did
 
 ## Reproduce
 
-Kaggle notebook `kaggle/kuhn_fp_kaggle.ipynb`; logs in `results/logs/`; figures from `python results/plot.py results/logs results`.
+- Code and tests: [GitHub](https://github.com/nirdesho6o/kuhn-poker-env). Figures: `python results/plot.py results/logs results`.
+- Training runs: [Kaggle notebook](https://www.kaggle.com/code/nirdesho6o/kuhn-poker-fictitious-play-vs-self-play) and the
+  [code snapshot it ran](https://www.kaggle.com/datasets/nirdesho6o/kuhn-poker-env).
+- Logs: `results/logs/`, also on [Hugging Face](https://huggingface.co/datasets/nirdesho6o/kuhn-fp-results).
+- Environment: [`nirdesho6o/kuhn-fp`](https://app.primeintellect.ai/dashboard/environments/nirdesho6o/kuhn-fp)
+  on the Prime Intellect Hub.

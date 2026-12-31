@@ -23,6 +23,11 @@ run (dashed in the figure). Fictitious play also trained on about half as many
 replies as self-play. [WRITEUP.md](WRITEUP.md) has the details and
 [PREREG.md](PREREG.md) the pre-registration.
 
+## Links
+- [Environment on the Prime Intellect Hub](https://app.primeintellect.ai/dashboard/environments/nirdesho6o/kuhn-fp): `prime env install nirdesho6o/kuhn-fp`
+- [Training notebook on Kaggle](https://www.kaggle.com/code/nirdesho6o/kuhn-poker-fictitious-play-vs-self-play) and the [code snapshot it ran](https://www.kaggle.com/datasets/nirdesho6o/kuhn-poker-env)
+- [Results and write-up on Hugging Face](https://huggingface.co/datasets/nirdesho6o/kuhn-fp-results)
+
 ## Layout
 - `kuhn_exploit/`: exact Kuhn poker best response and exploitability (NashConv/2, chips
   per hand), Nash family and reference strategies. Pure Python.

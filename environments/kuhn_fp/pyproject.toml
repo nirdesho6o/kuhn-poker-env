@@ -1,6 +1,6 @@
 [project]
 name = "kuhn-fp"
-version = "0.1.0"
+version = "0.1.1"
 description = "Kuhn poker against scripted opponents, including a fictitious-play pool of past strategies, with exact exploitability measurement."
 tags = ["game-theory", "poker", "multi-turn", "self-play", "fictitious-play", "kuhn-poker"]
 license = "MIT"

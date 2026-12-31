@@ -1,6 +1,6 @@
 [project]
 name = "kuhn-fp"
-version = "0.1.0"
+version = "0.1.1"
 description = "Kuhn poker vs scripted opponents (incl. a fictitious-play pool), with exact exploitability measurement."
 license = "MIT"
 license-files = ["LICENSE"]
